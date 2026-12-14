@@ -14,6 +14,8 @@
 
 No account, no upload — the secret never leaves your browser tab.
 
+📄 Prefer to read first? **[The 6 root causes of webhook signature mismatches (public gist)](https://gist.github.com/Tommy579/060a80975373680f5005fd5aa5d465c2)** — the diagnostic order, the provider matrix, and copy-paste verifiers in Node, Python and Go.
+
 ---
 
 ## Table of contents
