@@ -1,0 +1,45 @@
+{
+  "name": "webhook-security-checklist",
+  "version": "1.0.0",
+  "description": "Provider-by-provider webhook signature verification, replay protection and idempotency toolkit. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "cronguard": "./bin/cronguard.js"
+  },
+  "main": "./src/verify.js",
+  "exports": {
+    ".": "./src/verify.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "verify": "node bin/cronguard.js verify"
+  },
+  "keywords": [
+    "webhook",
+    "webhooks",
+    "hmac",
+    "signature-verification",
+    "stripe",
+    "github",
+    "shopify",
+    "idempotency",
+    "replay-protection",
+    "dead-letter-queue",
+    "security"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tommy579/webhook-security-checklist.git"
+  },
+  "dependencies": {}
+}
